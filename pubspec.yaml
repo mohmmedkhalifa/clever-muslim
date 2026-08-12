@@ -1,0 +1,51 @@
+name: muslim_app
+description: تطبيق ذكي للمسلم - أذكار، تسبيحات، قرآن
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.0.5
+  shared_preferences: ^2.2.0
+  intl: ^0.18.1
+  vibration: ^3.2.0
+  xml: ^6.3.0
+  flutter_native_splash: ^2.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter_native_splash:
+  color: "#6B1D2F"
+  image: assets/app_icon.png
+  color_dark: "#4A101D"
+  image_dark: assets/app_icon.png
+  android_12:
+    image: assets/app_icon.png
+    color: "#6B1D2F"
+    color_dark: "#4A101D"
+
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+    - assets/quran-uthmani.xml
+    - assets/amiri-regular.ttf
+    - assets/athkar_data.json
+
+  fonts:
+    - family: Amiri
+      fonts:
+        - asset: assets/amiri-regular.ttf
+    - family: Othmani
+      fonts:
+        - asset: assets/Othmani.ttf
+
+
